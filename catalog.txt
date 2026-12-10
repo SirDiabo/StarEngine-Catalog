@@ -1,10 +1,12 @@
 # StarEngine module catalog. See README.md for the format.
 format=1
 
-# name=FBXImportAssimp
-# repository=SirDiabo/StarEngine-FBXImportAssimp
-# version=1.1.0
-# category=Import
-# description=Imports FBX files by converting them to GLB with Assimp.
-# engineModule=true
-# minEngine=0.12
+# FBXImportAssimp
+name=FBXImportAssimp
+repository=SirDiabo/StarEngine-FBXImportAssimp
+version=1.0
+category=Import
+description=Imports FBX files by converting them to GLB with Assimp.
+thumb=FBXImportAssimp.png
+engineModule=true
+minEngine=0.11
